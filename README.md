@@ -19,3 +19,11 @@ I'll keep updating this repository as I solve more problems and learn new concep
 - LeetCode: [My LeetCode Profile](https://leetcode.com/u/anmol11379-web/)
 
 Just learning, practising, and getting better one problem at a time.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/anmol11379-web/Leetcode-solutions/tree/master/0009-palindrome-number) |
+<!---LeetCode Topics End-->
