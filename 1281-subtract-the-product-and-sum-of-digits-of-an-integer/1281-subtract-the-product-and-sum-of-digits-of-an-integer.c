@@ -1,0 +1,14 @@
+int subtractProductAndSum(int n) {
+     int product =1 ;
+     int sum =0;
+     int result ;
+     
+     while(n>0){
+        product = product * (n%10);
+        sum = sum + (n%10);
+        n= n/10;  
+     }
+
+     result = product - sum;
+     return result;
+};
