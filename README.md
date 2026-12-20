@@ -26,4 +26,5 @@ Just learning, practising, and getting better one problem at a time.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/anmol11379-web/Leetcode-solutions/tree/master/0009-palindrome-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/anmol11379-web/Leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 <!---LeetCode Topics End-->
