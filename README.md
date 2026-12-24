@@ -34,17 +34,13 @@ Just learning, practising, and getting better one problem at a time.
 ---
 
 <!---LeetCode Topics Start-->
-# LeetCode Topics
 ## LeetCode Topics
-|  |
 | ------- |
 - [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/anmol11379-web/Leetcode-solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer)
 ## Array
-|  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/anmol11379-web/Leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 ## Matrix
-|  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/anmol11379-web/Leetcode-solutions/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
